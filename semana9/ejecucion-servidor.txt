@@ -1,0 +1,3 @@
+Al ejecutar node server.js en la terminal muestra Servidor ejecutándose en puerto 3000 
+Al abrirlo en el navegador muestra Servidor activo y funcionando
+Al visitar la ruta /estado. muestra {"estado":"Servidor funcionando","servicio":"API comunitaria"}

@@ -1,0 +1,10 @@
+Sistema operativo
+Es el software base que administra todo el hardware del servidor y gestiona los recursos de la máquina. Se encarga de permitir que otros programas e intérpretes (como Node.js) puedan ejecutarse de forma segura y eficiente.
+ Node.js
+Es un entorno de ejecución para JavaScript que permite utilizar este lenguaje en el lado del servidor. Actúa como el motor que interpreta y ejecuta el código lógico de nuestra aplicación web fuera del navegador.
+ Aplicación server.js
+Es el archivo principal de código creado por el desarrollador donde se configura el servidor web de la aplicación. Contiene la lógica exacta para recibir las peticiones de los usuarios y enviarles las respuestas correspondientes.
+ Puerto
+Es un punto de conexión virtual o canal específico (representado por un número) que el servidor utiliza para escuchar el tráfico web. Permite dirigir las peticiones entrantes desde internet directamente hacia la aplicación correcta que se está ejecutando.
+ Logs
+Son archivos de registro automáticos donde se guarda de forma cronológica todo lo que sucede en el servidor. Sirven para auditar el sistema, revisar el historial de visitas y rastrear errores detallados cuando algo falla en la aplicación
